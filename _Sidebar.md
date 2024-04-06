@@ -14,3 +14,5 @@
   <li><a href="https://www.figma.com/file/rYpGgPYA4Lu5lhQ9oH0sna/TastyHub-system-architecture?type=design&node-id=0-1&mode=design&t=UrBSwthJm6k3EYxH-0">System Architecture</li>
   <li><a href="https://www.figma.com/file/Y4uJO2U6FBFpJfC3FJoI3J/Untitled?type=design&node-id=0%3A1&mode=design&t=xlPzPY3Il4kXHewU-1">UI Figma</li>
   <li>API</li>
+</ul>
+<br>
