@@ -1,3 +1,3 @@
-<h1>🧑‍🍳 TastyHub </h1>
+<h1>👨🏻‍🍳 TastyHub 👩🏻‍🍳</h1>
 
 
