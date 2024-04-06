@@ -1,0 +1,1 @@
+<img width="507" alt="스크린샷 2024-04-07 02 32 58" src="https://github.com/GraduationDku/tastyHub/assets/112964257/f1827f5d-464e-403f-8356-ed9a162eece3">
