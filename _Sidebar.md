@@ -1,9 +1,9 @@
 <ul>
 <h3>📄 프로젝트 문서</h3>
 <hr>
-  <li>주제 제안서</li>
-  <li>프로젝트 최종 제안서</li>
-  <li>시스템 설계 제안서</li>
+  <li>[주제 제안서](https://github.com/GraduationDku/tastyHub/blob/dev/%E1%84%8C%E1%85%AE%E1%84%8C%E1%85%A6%20%E1%84%8C%E1%85%A6%E1%84%8B%E1%85%A1%E1%86%AB%E1%84%89%E1%85%A5.pdf)</li>
+  <li>[프로젝트 최종 제안서](https://github.com/GraduationDku/tastyHub/blob/dev/%E1%84%91%E1%85%B3%E1%84%85%E1%85%A9%E1%84%8C%E1%85%A6%E1%86%A8%E1%84%90%E1%85%B3%20%E1%84%8E%E1%85%AC%E1%84%8C%E1%85%A9%E1%86%BC%20%E1%84%8C%E1%85%A6%E1%84%8B%E1%85%A1%E1%86%AB%E1%84%89%E1%85%A5.pdf)</li>
+  <li>[시스템 설계 제안서](https://github.com/GraduationDku/tastyHub/blob/dev/%E1%84%89%E1%85%B5%E1%84%89%E1%85%B3%E1%84%90%E1%85%A6%E1%86%B7%20%E1%84%89%E1%85%A5%E1%86%AF%E1%84%80%E1%85%A8%20%E1%84%8C%E1%85%A6%E1%84%8B%E1%85%A1%E1%86%AB%E1%84%89%E1%85%A5.pdf)</li>
   <li>프로젝트 활동 보고서 - 1w</li>
 </ul>
 
