@@ -7,6 +7,10 @@
 </ul>
 
 <ul>
+<h3>📄 프로젝트 활동 보고서 </h3>
+  <li>1 week</li>
+    <li><a href="https://github.com/GraduationDku/tastyHub/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%99%9C%EB%8F%99-%EB%B3%B4%EA%B3%A0%EC%84%9C_1w#%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8%EC%84%9C">기능 명세서<li>
+<ul>
 <h3>📄 개발 문서</h3>
 <hr>
   <li><a href="https://www.figma.com/file/rYpGgPYA4Lu5lhQ9oH0sna/TastyHub-system-architecture?type=design&node-id=0-1&mode=design&t=UrBSwthJm6k3EYxH-0">System Architecture</li>
